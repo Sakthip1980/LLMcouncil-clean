@@ -1,0 +1,35 @@
+.stage3 {
+  background: var(--bg-accent-green);
+  border-color: var(--border-green);
+}
+
+.final-response {
+  background: var(--bg-primary);
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid var(--border-green);
+}
+
+.chairman-label {
+  color: var(--color-green);
+  font-size: 12px;
+  font-family: monospace;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.final-text {
+  color: var(--text-primary);
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+@media (max-width: 767px) {
+  .final-response {
+    padding: 14px;
+  }
+
+  .final-text {
+    font-size: 14px;
+  }
+}
